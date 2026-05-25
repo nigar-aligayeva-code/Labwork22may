@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "7686b426",
+    "Name": "Harry Potter and the Philosopher\u0027s Stone",
+    "Author": "J.K. Rowling",
+    "Stock": 5,
+    "Status": 0,
+    "MainCat": 1,
+    "SubCat": 1,
+    "Price": 6.99,
+    "CreatedAt": "2026-05-22T20:28:28.2359745+04:00",
+    "SalesCount": 0
+  },
+  {
+    "Id": "ae3f9a60",
+    "Name": "Sapiens: A Brief History of Humankind",
+    "Author": "Yuval Noah Harari",
+    "Stock": 3,
+    "Status": 0,
+    "MainCat": 2,
+    "SubCat": 6,
+    "Price": 3.50,
+    "CreatedAt": "2026-05-22T20:29:46.7757939+04:00",
+    "SalesCount": 0
+  },
+  {
+    "Id": "27fc8119",
+    "Name": "The Gruffalo",
+    "Author": "Julia Donaldson",
+    "Stock": 10,
+    "Status": 0,
+    "MainCat": 3,
+    "SubCat": 9,
+    "Price": 4.50,
+    "CreatedAt": "2026-05-22T20:31:28.394884+04:00",
+    "SalesCount": 0
+  },
+  {
+    "Id": "167becc6",
+    "Name": "A Game of Thrones (Signed Edition)",
+    "Author": "George R.R. Martin",
+    "Stock": 1,
+    "Status": 0,
+    "MainCat": 4,
+    "SubCat": 12,
+    "Price": 120,
+    "CreatedAt": "2026-05-22T20:32:29.1084527+04:00",
+    "SalesCount": 0
+  }
+]

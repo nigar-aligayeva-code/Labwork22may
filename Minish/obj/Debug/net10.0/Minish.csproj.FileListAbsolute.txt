@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\Minish\Minish\bin\Debug\net10.0\Minish.exe
+C:\Users\User\source\repos\Minish\Minish\bin\Debug\net10.0\Minish.deps.json
+C:\Users\User\source\repos\Minish\Minish\bin\Debug\net10.0\Minish.runtimeconfig.json
+C:\Users\User\source\repos\Minish\Minish\bin\Debug\net10.0\Minish.dll
+C:\Users\User\source\repos\Minish\Minish\bin\Debug\net10.0\Minish.pdb
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.AssemblyInfo.cs
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.dll
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\refint\Minish.dll
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.pdb
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\Minish.genruntimeconfig.cache
+C:\Users\User\source\repos\Minish\Minish\obj\Debug\net10.0\ref\Minish.dll

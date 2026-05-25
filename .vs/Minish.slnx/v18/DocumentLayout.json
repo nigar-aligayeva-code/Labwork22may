@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Minish\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\enums\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\enums\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\managementapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\managementapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\files\\books.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\files\\books.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\enums\\bookstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\enums\\bookstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|c:\\users\\user\\source\\repos\\minish\\minish\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80740A7E-60D4-AE06-96C7-258F1DD82663}|Minish\\Minish.csproj|solutionrelative:minish\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 342,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 58,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Enums\\Category.cs",
+              "RelativeDocumentMoniker": "Minish\\Enums\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Enums\\Category.cs",
+              "RelativeToolTip": "Minish\\Enums\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:19:10.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManagementApplication.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\ManagementApplication.cs",
+              "RelativeDocumentMoniker": "Minish\\ManagementApplication.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\ManagementApplication.cs",
+              "RelativeToolTip": "Minish\\ManagementApplication.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAowNwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:34:05.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "Minish\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Services\\BookService.cs",
+              "RelativeToolTip": "Minish\\Services\\BookService.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAowLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:32:54.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Repository\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Minish\\Repository\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Repository\\BookRepository.cs",
+              "RelativeToolTip": "Minish\\Repository\\BookRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:32:04.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Books.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Files\\Books.json",
+              "RelativeDocumentMoniker": "Minish\\Files\\Books.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Files\\Books.json",
+              "RelativeToolTip": "Minish\\Files\\Books.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-22T15:10:35.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Minish\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Models\\Book.cs",
+              "RelativeToolTip": "Minish\\Models\\Book.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:08:59.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookStatus.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Enums\\BookStatus.cs",
+              "RelativeDocumentMoniker": "Minish\\Enums\\BookStatus.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Enums\\BookStatus.cs",
+              "RelativeToolTip": "Minish\\Enums\\BookStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:11:29.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Program.cs",
+              "RelativeDocumentMoniker": "Minish\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Minish\\Minish\\Program.cs",
+              "RelativeToolTip": "Minish\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:05:30.364Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
